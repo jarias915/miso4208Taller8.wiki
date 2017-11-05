@@ -154,11 +154,11 @@ Resultados de la consola API REST:
 
 Correo de notificacion del Conformity Monkey:
 
-![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6AWSEmailConformityMonkey.jpg)
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSEmailConformityMonkey01.jpg)
 
 Correo de notificacion del Janitor Monkey:
 
-![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6AWSEmailJanitorMonkey.jpg)
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSEmailJanitorMonkey01.jpg)
 
 Monitoreo de la instancia en AWS:
 
