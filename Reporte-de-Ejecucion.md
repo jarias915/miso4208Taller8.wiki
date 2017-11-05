@@ -152,11 +152,11 @@ Resultados de la consola API REST:
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSConsoleAPIRest(4).jpg)
 
-Correo de notificacion del Conformity Monkey:
+Correo de notificacion del Conformity Monkey, en total se recibieron 14 correos de este Monkey, no se adjuntan todos los correos ya que al revisarlos todos el contenido era el mismo que se presenta a continuacion:
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSEmailConformityMonkey01.jpg)
 
-Correo de notificacion del Janitor Monkey:
+Correo de notificacion del Janitor Monkey, en total se recibieron 13 correos de este Monkey, no se adjuntan todos los correos ya que al revisarlos todos el contenido era el mismo que se presenta a continuacion:
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSEmailJanitorMonkey01.jpg)
 
