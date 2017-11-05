@@ -3,6 +3,8 @@
 
 ## Ejecucion 1
 
+Ejecucion no exitosa. Mas adelante se explica como se soluciono.
+
 [Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion1.txt)
 
 Al no poder ejecutar bien esta ejecucion se monitoreo la instancia en AWS pero no se encontro ningun reporte anormal en la instancia.
@@ -11,6 +13,8 @@ Al no poder ejecutar bien esta ejecucion se monitoreo la instancia en AWS pero n
 
 
 ## Ejecucion 2
+
+Ejecucion no exitosa. Mas adelante se explica como se soluciono.
 
 [Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion2.txt)
 
