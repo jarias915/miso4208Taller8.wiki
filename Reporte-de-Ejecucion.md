@@ -21,7 +21,7 @@ Las ejecuciones 1 y 2 no fueron exitosas, se obtuvieron excepciones de envio del
 
 1-- En el archivo simianarmy.properties fue necesario usar la siguiente linea ya que no se estaban enviando los correos de notificacion correctamente:
 
-# Region override for Amazon Simple Email Service Client
+Region override for Amazon Simple Email Service Client
 simianarmy.aws.email.region=us-west-2
 
 2-- IIS - Team Foundation Server. TFS estaba en el puerto 8080 por lo que toca hacer stop al servidor de IIS o cambiar el binding del TFS a otro puerto diferente ya que el servidor Jetty usa este puerto y genera excepcion de que no puede arrancar el jetty server:
