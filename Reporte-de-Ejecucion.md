@@ -136,3 +136,34 @@ Monitoreo de la instancia en AWS:
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6AWSInstanceTags.jpg)
 
 
+## Ejecucion 7
+
+Esta ejecucion se dejo correr por casi 14 horas.
+
+[Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7.txt)
+
+Resultados de la consola API REST:
+
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSConsoleAPIRest(1).jpg)
+
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSConsoleAPIRest(2).jpg)
+
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSConsoleAPIRest(3).jpg)
+
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSConsoleAPIRest(4).jpg)
+
+Correo de notificacion del Conformity Monkey:
+
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6AWSEmailConformityMonkey.jpg)
+
+Correo de notificacion del Janitor Monkey:
+
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6AWSEmailJanitorMonkey.jpg)
+
+Monitoreo de la instancia en AWS:
+
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSInstance.jpg)
+
+
+
+
