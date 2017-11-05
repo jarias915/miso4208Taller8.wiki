@@ -4,7 +4,7 @@
 
 [Traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion1.txt)
 
-![https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion1AWSConsole.jpg](traza)
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion1AWSConsole.jpg)
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion2-3AWSInstance.jpg)
 
