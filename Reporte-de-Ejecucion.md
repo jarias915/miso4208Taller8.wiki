@@ -15,6 +15,24 @@
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion2AWSConsole.jpg)
 
 
+## Notas Ejecuciones 1 y 2
+
+Las ejecuciones 1 y 2 no fueron exitosas, se obtuvieron excepciones de envio del correo y tambien de que el Jetty Server no pudo inicializarse correctamente, fue necesario tomar las siguientes acciones.
+
+1-- En el archivo simianarmy.properties fue necesario usar la siguiente linea ya que no se estaban enviando los correos de notificacion correctamente:
+
+# Region override for Amazon Simple Email Service Client
+simianarmy.aws.email.region=us-west-2
+
+2-- IIS - Team Foundation Server. TFS estaba en el puerto 8080 por lo que toca hacer stop al servidor de IIS o cambiar el binding del TFS a otro puerto diferente ya que el servidor Jetty usa este puerto y genera excepcion de que no puede arrancar el jetty server:
+
+failed SelectChannelConnector@0.0.0.0:8080: java.net.BindException: Address already in use: bind
+failed Server@236f3885: java.net.BindException: Address already in use: bind
+:jettyRun FAILED
+
+Despues de hechas estas correcciones ya se pudieron ejecutar los Monkeys.
+
+
 ## Ejecucion 3
 
 [Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion3.txt)
