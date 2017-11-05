@@ -10,8 +10,6 @@
 
 ## Ejecucion 2
 
-![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion2-3AWSInstance.jpg)
-
 [Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion2.txt)
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion2AWSConsole.jpg)
@@ -20,6 +18,8 @@
 ## Ejecucion 3
 
 [Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion3.txt)
+
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion2-3AWSInstance.jpg)
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion3AWSConsoleAPIRest.jpg)
 
