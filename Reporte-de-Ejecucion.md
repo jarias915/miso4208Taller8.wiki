@@ -48,11 +48,19 @@ Despues de hechas estas correcciones ya se pudieron ejecutar los Monkeys.
 
 [Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion3.txt)
 
+Monitoreo de la instancia en AWS:
+
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion2-3AWSInstance.jpg)
+
+Resultados de la consola API REST:
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion3AWSConsoleAPIRest.jpg)
 
+Correo de notificacion del Conformity Monkey:
+
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion3AWSEmailConformityMonkey.jpg)
+
+Correo de notificacion del Janitor Monkey:
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion3AWSEmailJanitorMonkey.jpg)
 
@@ -61,9 +69,15 @@ Despues de hechas estas correcciones ya se pudieron ejecutar los Monkeys.
 
 [Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion4.txt)
 
+Resultados de la consola API REST:
+
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion4AWSConsoleAPIRest.jpg)
 
+Correo de notificacion del Conformity Monkey:
+
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion4AWSEmailConformityMonkey.jpg)
+
+Correo de notificacion del Janitor Monkey:
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion4AWSEmailJanitorMonkey.jpg)
 
@@ -72,11 +86,19 @@ Despues de hechas estas correcciones ya se pudieron ejecutar los Monkeys.
 
 [Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion5.txt)
 
+Resultados de la consola API REST:
+
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion5AWSConsoleAPIRest.jpg)
+
+Correo de notificacion del Conformity Monkey:
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion5AWSEmailConformityMonkey.jpg)
 
+Correo de notificacion del Janitor Monkey:
+
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion5AWSEmailJanitorMonkey.jpg)
+
+Monitoreo de la instancia en AWS:
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion5AWSInstance.jpg)
 
@@ -85,65 +107,32 @@ Despues de hechas estas correcciones ya se pudieron ejecutar los Monkeys.
 
 [Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6.txt)
 
+Resultados de la consola API REST:
+
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6AWSConsoleAPIRest.jpg)
+
+Correo de notificacion del Conformity Monkey:
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6AWSEmailConformityMonkey.jpg)
 
+Correo de notificacion del Janitor Monkey:
+
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6AWSEmailJanitorMonkey.jpg)
+
+Monitoreo de la instancia en AWS:
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6AWSInstanceDescription.jpg)
 
+Monitoreo de la instancia en AWS:
+
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6AWSInstanceMonitoring.jpg)
+
+Monitoreo de la instancia en AWS:
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6AWSInstanceStatusChecks.jpg)
 
+Monitoreo de la instancia en AWS:
+
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion6AWSInstanceTags.jpg)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
