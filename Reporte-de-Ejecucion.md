@@ -5,12 +5,16 @@
 
 [Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion1.txt)
 
+Al no poder ejecutar bien esta ejecucion se monitoreo la instancia en AWS pero no se encontro ningun reporte anormal en la instancia.
+
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion1AWSConsole.jpg)
 
 
 ## Ejecucion 2
 
 [Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion2.txt)
+
+Al no poder ejecutar bien esta ejecucion se monitoreo la instancia en AWS pero no se encontro ningun reporte anormal en la instancia.
 
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion2AWSConsole.jpg)
 
