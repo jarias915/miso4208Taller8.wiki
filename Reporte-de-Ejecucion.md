@@ -165,5 +165,17 @@ Monitoreo de la instancia en AWS:
 ![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSInstance.jpg)
 
 
+## Ejecucion 8
 
+Esta ejecucion se dejo correr por casi 16 horas.
+
+[Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion8.txt)
+
+Correo de notificacion del Conformity Monkey, en total se recibieron 14 correos de este Monkey, no se adjuntan todos los correos ya que al revisarlos todos el contenido era el mismo que se presenta a continuacion:
+
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSEmailConformityMonkey01.jpg)
+
+Correo de notificacion del Janitor Monkey, en total se recibieron 13 correos de este Monkey, no se adjuntan todos los correos ya que al revisarlos todos el contenido era el mismo que se presenta a continuacion:
+
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSEmailJanitorMonkey01.jpg)
 
