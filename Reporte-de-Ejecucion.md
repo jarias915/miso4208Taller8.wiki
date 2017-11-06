@@ -169,13 +169,29 @@ Monitoreo de la instancia en AWS:
 
 Esta ejecucion se dejo correr por casi 16 horas.
 
+Para esta ejecucion se cambiaron las propiedades del archivo chaos properties para probar todas las estrategias de ataque del Chaos Monkey:
+
+# Strategies - JC before it was only the first one set to true and the rest to false
+simianarmy.chaos.shutdowninstance.enabled = true
+simianarmy.chaos.blockallnetworktraffic.enabled = true
+simianarmy.chaos.burncpu.enabled = true
+simianarmy.chaos.killprocesses.enabled = true
+simianarmy.chaos.nullroute.enabled = true
+simianarmy.chaos.failec2.enabled = true
+simianarmy.chaos.faildns.enabled = true
+simianarmy.chaos.faildynamodb.enabled = true
+simianarmy.chaos.fails3.enabled = true
+simianarmy.chaos.networkcorruption.enabled = true
+simianarmy.chaos.networklatency.enabled = true
+simianarmy.chaos.networkloss.enabled = true
+
 [Traza de la consola](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion8.txt)
 
 Correo de notificacion del Conformity Monkey, en total se recibieron 16 correos de este Monkey, no se adjuntan todos los correos ya que al revisarlos todos el contenido era el mismo que se presenta a continuacion:
 
-![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSEmailConformityMonkey01.jpg)
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion8AWSEmailConformityMonkey.jpg)
 
 Correo de notificacion del Janitor Monkey, en total se recibieron 16 correos de este Monkey, no se adjuntan todos los correos ya que al revisarlos todos el contenido era el mismo que se presenta a continuacion:
 
-![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion7AWSEmailJanitorMonkey01.jpg)
+![traza](https://github.com/jarias915/miso4208Taller8/blob/master/Repositorio/TrazaEjecucion8AWSEmailJanitorMonkey.jpg)
 
